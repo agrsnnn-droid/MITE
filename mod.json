@@ -1,0 +1,49 @@
+{
+  "geode": "6.1.0",
+  "gd": { "win": "2.2091", "mac": "2.2091", "android": "2.2091", "ios": "2.2091" },
+  "id": "batorisanciyt.mite",
+  "name": "MITE",
+  "version": "v1.0.0",
+  "developer": "BatoriSanciYT",
+  "description": "MITE speed control for Geometry Dash with an in-game panel, configurable hotkeys, and persistent settings.",
+  "settings": {
+    "speed-enabled": { "type": "bool", "name": "Enable speed control", "default": false },
+    "speed-value": { "type": "float", "name": "Game speed", "default": 1.0, "min": 0.1, "max": 5.0, "control": { "slider": true, "slider-step": 0.1 } },
+    "speed-indicator": { "type": "bool", "name": "Show speed indicator", "default": true },
+    "speed-music": { "type": "bool", "name": "Apply speed to music", "default": false },
+    "hitbox-player": { "type": "bool", "name": "Player hitbox", "default": false },
+    "hitbox-hazards": { "type": "bool", "name": "Hazard hitboxes", "default": false },
+    "hitbox-ground": { "type": "bool", "name": "Ground hitboxes", "default": false },
+    "hitbox-hide-death": { "type": "bool", "name": "Hide hitboxes on death", "default": true },
+    "hitbox-color": { "type": "int", "name": "Hitbox color", "default": 0, "min": 0, "max": 5 },
+    "hitbox-opacity": { "type": "float", "name": "Hitbox opacity", "default": 0.75, "min": 0.1, "max": 1.0, "control": { "slider": true, "slider-step": 0.05 } },
+    "hitbox-thickness": { "type": "float", "name": "Hitbox thickness", "default": 2.0, "min": 1.0, "max": 5.0, "control": { "slider": true, "slider-step": 0.5 } },
+    "music-override": { "type": "bool", "name": "Override level music", "default": false },
+    "music-song": { "type": "int", "name": "Official song", "default": 1, "min": 1, "max": 10 },
+    "music-loop": { "type": "bool", "name": "Loop replacement music", "default": false },
+    "no-death-effect": { "type": "bool", "name": "No death effect", "default": false },
+    "instant-respawn": { "type": "bool", "name": "Instant respawn", "default": false },
+    "show-fps": { "type": "bool", "name": "Show FPS counter", "default": false },
+    "open-menu-key": { "type": "keybind", "name": "Open MITE menu", "category": "gameplay", "default": "Tab" },
+    "show-on-startup": { "type": "bool", "name": "Show menu on startup", "default": false },
+    "compact-mode": { "type": "bool", "name": "Compact mode", "default": false },
+    "ui-scale": {
+      "type": "float",
+      "name": "Control panel size",
+      "description": "Adjusts the size of the speed control panel.",
+      "default": 1.0,
+      "min": 0.75,
+      "max": 1.25,
+      "control": { "slider": true, "slider-step": 0.05 }
+    },
+    "reduced-motion": {
+      "type": "bool",
+      "name": "Reduced motion",
+      "description": "Disable the switch's animated knob slide.",
+      "default": true
+    },
+    "speed-up": { "type": "keybind", "name": "Increase speed", "category": "gameplay", "default": "F6" },
+    "speed-down": { "type": "keybind", "name": "Decrease speed", "category": "gameplay", "default": "F7" },
+    "speed-reset": { "type": "keybind", "name": "Reset speed", "category": "gameplay", "default": "F8" }
+  }
+}

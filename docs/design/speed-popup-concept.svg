@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600">
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1">
+      <stop offset="0" stop-color="#26345f"/>
+      <stop offset="1" stop-color="#111936"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#080d22" flood-opacity=".55"/>
+    </filter>
+    <style>
+      .row { font: 16px 'Trebuchet MS', Arial, sans-serif; fill: #F3F5FF; }
+      .muted { font: 13px 'Trebuchet MS', Arial, sans-serif; fill: #A9B3E0; }
+      .small { font: 12px 'Trebuchet MS', Arial, sans-serif; fill: #A9B3E0; }
+      .button { font: 14px 'Trebuchet MS', Arial, sans-serif; fill: #F3F5FF; }
+      .goldText { font: 14px 'Trebuchet MS', Arial, sans-serif; font-weight: 700; fill: #1B2559; }
+      .divider { stroke: #2B3775; stroke-width: 1; }
+    </style>
+  </defs>
+
+  <!-- Dimmed game view: the modal stays the single focal point. -->
+  <rect width="960" height="600" fill="url(#bg)"/>
+  <g opacity=".17" fill="#A9B3E0">
+    <path d="M0 450h960v150H0z"/>
+    <path d="M90 445V330h82v115m80 0V260h78v185m115 0V350h93v95m90 0V295h80v150m87 0V365h74v80"/>
+    <path d="M0 455h960v6H0z"/>
+  </g>
+  <rect width="960" height="600" fill="#12183A" fill-opacity=".78"/>
+
+  <!-- Popup and left navigation rail. -->
+  <g filter="url(#shadow)">
+    <rect x="208" y="78" width="544" height="444" rx="10" fill="#1B2559" stroke="#2B3775"/>
+    <path d="M218 78h58v444h-58a10 10 0 0 1-10-10V88a10 10 0 0 1 10-10z" fill="#151D4B"/>
+    <path d="M218 78h48v444h-48a10 10 0 0 1-10-10V88a10 10 0 0 1 10-10z" fill="#151D4B"/>
+    <path d="M208 112v36" stroke="#FFC83D" stroke-width="3"/>
+    <!-- A single active Speed item; no pretend tabs. -->
+    <g transform="translate(232 130)" fill="none" stroke="#FFC83D" stroke-width="2" stroke-linecap="round">
+      <path d="M-8-7h16M-8 0h16M-8 7h16"/>
+      <circle cx="-3" cy="-7" r="2.5" fill="#151D4B"/>
+      <circle cx="4" cy="0" r="2.5" fill="#151D4B"/>
+      <circle cx="-1" cy="7" r="2.5" fill="#151D4B"/>
+    </g>
+  </g>
+
+  <!-- Header. -->
+  <text x="300" y="119" font-family="Trebuchet MS, Arial, sans-serif" font-size="25" font-weight="700" fill="#F3F5FF">Speed control</text>
+  <path d="M712 101l14 14m0-14-14 14" stroke="#A9B3E0" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- One memorable element: the current speed value. -->
+  <text x="300" y="160" class="muted">Current speed</text>
+  <text x="300" y="211" font-family="Trebuchet MS, Arial, sans-serif" font-size="42" font-weight="700" fill="#F3F5FF">1.00×</text>
+
+  <!-- Speed row: left label, all controls aligned to the right. -->
+  <text x="300" y="259" class="row">Game speed</text>
+  <g>
+    <rect x="455" y="238" width="44" height="44" rx="8" fill="#25316F" stroke="#2B3775"/>
+    <text x="477" y="267" text-anchor="middle" class="row" font-size="24">−</text>
+    <rect x="510" y="256" width="150" height="8" rx="4" fill="#34417F"/>
+    <rect x="510" y="256" width="72" height="8" rx="4" fill="#FFC83D"/>
+    <circle cx="582" cy="260" r="10" fill="#FFC83D" stroke="#1B2559" stroke-width="3"/>
+    <rect x="671" y="238" width="44" height="44" rx="8" fill="#25316F" stroke="#2B3775"/>
+    <text x="693" y="267" text-anchor="middle" class="row" font-size="24">+</text>
+  </g>
+  <path d="M300 298h415" class="divider"/>
+
+  <!-- Preset row. -->
+  <text x="300" y="330" class="row">Presets</text>
+  <g>
+    <rect x="452" y="309" width="58" height="44" rx="8" fill="#25316F" stroke="#2B3775"/>
+    <text x="481" y="336" text-anchor="middle" class="button">0.5×</text>
+    <rect x="518" y="309" width="50" height="44" rx="8" fill="#FFC83D"/>
+    <text x="543" y="336" text-anchor="middle" class="goldText">1×</text>
+    <rect x="576" y="309" width="50" height="44" rx="8" fill="#25316F" stroke="#2B3775"/>
+    <text x="601" y="336" text-anchor="middle" class="button">2×</text>
+    <rect x="634" y="309" width="58" height="44" rx="8" fill="#25316F" stroke="#2B3775"/>
+    <text x="663" y="336" text-anchor="middle" class="button">3×</text>
+  </g>
+  <path d="M300 369h415" class="divider"/>
+
+  <!-- Toggle row. -->
+  <text x="300" y="401" class="row">Apply speed in levels</text>
+  <rect x="671" y="382" width="36" height="20" rx="10" fill="#FFC83D"/>
+  <circle cx="697" cy="392" r="8" fill="#1B2559"/>
+  <path d="M300 422h415" class="divider"/>
+
+  <!-- Reset row. -->
+  <text x="300" y="455" class="row">Return to 1×</text>
+  <rect x="649" y="433" width="66" height="36" rx="8" fill="#25316F" stroke="#2B3775"/>
+  <text x="682" y="456" text-anchor="middle" class="button">Reset</text>
+  <text x="300" y="495" class="small">Game speed does not change music playback.</text>
+
+  <text x="24" y="570" font-family="Trebuchet MS, Arial, sans-serif" font-size="12" fill="#A9B3E0" opacity=".72">Speed control popup · layout concept based on your reference</text>
+</svg>
